@@ -1,0 +1,6 @@
+{
+  "name": "LINCODE • LABS",
+  "description": "A sophisticated minimal Neo-Brutalist maintenance dashboard for Lincode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
