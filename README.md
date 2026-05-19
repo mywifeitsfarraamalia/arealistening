@@ -89,4 +89,4 @@ npm run build
 
 ## Author
 
-Developed by Zea.
+Developed by Dika hytam.
